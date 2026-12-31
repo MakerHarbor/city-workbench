@@ -1,0 +1,10 @@
+{
+ "type":"FeatureCollection",
+ "name":"Courtyard evidence check",
+ "features":[
+  {"type":"Feature","id":"B01","properties":{"building":"yes","height":"21 m"},"geometry":{"type":"Polygon","coordinates":[[[0,0],[0.00036,0],[0.00036,0.00034],[0,0.00034],[0,0]],[[0.0001,0.0001],[0.0001,0.0002],[0.0002,0.0002],[0.0002,0.0001],[0.0001,0.0001]]]}},
+  {"type":"Feature","id":"B02","properties":{"building":"yes","building:levels":4},"geometry":{"type":"Polygon","coordinates":[[[0.00046,0],[0.00069,0],[0.00068,0.00027],[0.00046,0.00027],[0.00046,0]]]}},
+  {"type":"Feature","id":"B03","properties":{"building":"yes"},"geometry":{"type":"Polygon","coordinates":[[[0.0008,0],[0.001,0.00001],[0.00095,0.0003],[0.0008,0.0003],[0.0008,0]]]}},
+  {"type":"Feature","id":"R01","properties":{"highway":"residential","width":7},"geometry":{"type":"LineString","coordinates":[[0,-0.0001],[0.00036,-0.0001],[0.001,-0.00008]]}}
+ ]
+}

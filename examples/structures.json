@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "kind": "loft",
+      "id": "east-tower",
+      "height": 154,
+      "occupiedHeight": 134,
+      "levels": 30,
+      "columns": 28,
+      "maxLevel": 10,
+      "baseDiameter": 27,
+      "maxDiameter": 31,
+      "upperDiameter": 16,
+      "faceWidth": 0.31,
+      "occupancy": 0.38,
+      "estimates": ["Synthetic geometry and lighting for an offline example."]
+    },
+    {
+      "kind": "loft",
+      "id": "west-tower",
+      "height": 94,
+      "occupiedHeight": 83,
+      "levels": 19,
+      "columns": 20,
+      "maxLevel": 8,
+      "baseDiameter": 20,
+      "maxDiameter": 23,
+      "upperDiameter": 13,
+      "faceWidth": 0.27,
+      "occupancy": 0.55,
+      "estimates": ["Synthetic geometry and lighting for an offline example."]
+    }
+  ]
+}

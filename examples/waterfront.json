@@ -1,0 +1,98 @@
+{
+  "sunAzimuth": 306,
+  "probe": [
+    0,
+    -23,
+    216
+  ],
+  "width": 320,
+  "height": 180,
+  "top": 16,
+  "modelBudget": 90000,
+  "renderBudget": 144,
+  "optics": {
+    "atmosphere": true,
+    "elevation": 6,
+    "exposure": 0.19,
+    "bloom": 0.16,
+    "contact": 0.73,
+    "temperature": -0.016
+  },
+  "cameras": [
+    {
+      "name": "Across the bay",
+      "eye": [
+        170,
+        19,
+        413
+      ],
+      "target": [
+        -25,
+        81,
+        -23
+      ],
+      "fov": 39,
+      "weight": 3
+    },
+    {
+      "name": "Crown",
+      "eye": [
+        46,
+        146,
+        33
+      ],
+      "target": [
+        0,
+        193,
+        -23
+      ],
+      "fov": 48,
+      "weight": 1
+    },
+    {
+      "name": "Curtain wall",
+      "eye": [
+        32,
+        68,
+        11
+      ],
+      "target": [
+        1,
+        82,
+        -23
+      ],
+      "fov": 37,
+      "weight": 1
+    },
+    {
+      "name": "Promenade",
+      "eye": [
+        -153,
+        8,
+        131
+      ],
+      "target": [
+        0,
+        14,
+        50
+      ],
+      "fov": 26,
+      "weight": 1
+    },
+    {
+      "name": "Reverse angle",
+      "eye": [
+        -78,
+        226,
+        -189
+      ],
+      "target": [
+        0,
+        132,
+        -23
+      ],
+      "fov": 58,
+      "weight": 1
+    }
+  ]
+}

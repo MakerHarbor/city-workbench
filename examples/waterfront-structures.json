@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "kind": "loft",
+      "id": "beacon",
+      "detail": "architectural",
+      "height": 226,
+      "occupiedHeight": 198,
+      "levels": 49,
+      "columns": 36,
+      "maxLevel": 14,
+      "baseDiameter": 44,
+      "maxDiameter": 49,
+      "upperDiameter": 21,
+      "faceWidth": 0.49,
+      "occupancy": 0.38,
+      "estimates": [
+        "Original fictional tower. All dimensions and materials are illustrative."
+      ]
+    }
+  ]
+}

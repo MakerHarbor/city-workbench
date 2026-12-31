@@ -1,0 +1,16 @@
+{
+  "type": "FeatureCollection",
+  "name": "Assembly yard (synthetic overlap check)",
+  "coordinates": "local-m",
+  "features": [
+    {"type":"Feature","id":"hall","properties":{"building":"yes","height":12},"geometry":{"type":"Polygon","coordinates":[[[0,0],[20,0],[20,16],[0,16],[0,0]]]}},
+    {"type":"Feature","id":"annex","properties":{"building":"yes","height":6},"geometry":{"type":"Polygon","coordinates":[[[18,4],[26,4],[26,10],[18,10],[18,4]]]}},
+    {"type":"Feature","id":"court","properties":{"building":"yes","height":10},"geometry":{"type":"Polygon","coordinates":[[[31,0],[54,0],[54,20],[31,20],[31,0]],[[36,4],[36,16],[49,16],[49,4],[36,4]]]}},
+    {"type":"Feature","id":"kiosk","properties":{"building":"yes","height":4},"geometry":{"type":"Polygon","coordinates":[[[38,8],[43,8],[43,12],[38,12],[38,8]]]}},
+    {"type":"Feature","id":"podium","properties":{"building":"yes","height":5},"geometry":{"type":"Polygon","coordinates":[[[0,20],[13,20],[13,32],[0,32],[0,20]]]}},
+    {"type":"Feature","id":"tower","properties":{"building":"yes","min_height":5,"height":22},"geometry":{"type":"Polygon","coordinates":[[[1,21],[11,21],[11,31],[1,31],[1,21]]]}},
+    {"type":"Feature","id":"gallery","properties":{"building":"yes","height":9},"geometry":{"type":"Polygon","coordinates":[[[14,20],[26,20],[26,32],[14,32],[14,20]]]}},
+    {"type":"Feature","id":"wing","properties":{"building:part":"yes","building:parent":"gallery","height":8},"geometry":{"type":"Polygon","coordinates":[[[17,20],[22,20],[22,31],[17,31],[17,20]]]}},
+    {"type":"Feature","id":"lane","properties":{"highway":"service","width":4},"geometry":{"type":"LineString","coordinates":[[-5,-4],[60,-4]]}}
+  ]
+}

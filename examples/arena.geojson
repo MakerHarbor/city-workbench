@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "name": "Synthetic arena district",
+  "coordinates": "local-m",
+  "features": [
+    {"type":"Feature","id":"arena","properties":{"building":"stadium","height":38},"geometry":{"type":"Polygon","coordinates":[[[-40,-78],[-15,-90],[12,-99],[37,-102],[62,-99],[86,-91],[105,-78],[121,-62],[132,-37],[136,-10],[136,13],[131,40],[118,64],[101,83],[82,95],[58,102],[27,103],[0,98],[-22,88],[-40,78],[-40,-78]],[[102,0],[101.1,-13.2],[98.44,-25.99],[94.1,-38],[88.2,-48.85],[80.92,-58.22],[72.5,-65.82],[63.18,-71.42],[53.25,-74.85],[43,-76],[32.75,-74.85],[22.82,-71.42],[13.5,-65.82],[5.08,-58.22],[-2.2,-48.85],[-8.1,-38],[-12.44,-25.99],[-15.1,-13.2],[-16,0],[-15.1,13.2],[-12.44,25.99],[-8.1,38],[-2.2,48.85],[5.08,58.22],[13.5,65.82],[22.82,71.42],[32.75,74.85],[43,76],[53.25,74.85],[63.18,71.42],[72.5,65.82],[80.92,58.22],[88.2,48.85],[94.1,38],[98.44,25.99],[101.1,13.2],[102,0]]]}},
+    {"type":"Feature","id":"hall","properties":{"building":"sports_hall","height":34},"geometry":{"type":"Polygon","coordinates":[[[-40,78],[-60,74],[-88,71],[-112,63],[-128,46],[-137,24],[-140,0],[-137,-24],[-128,-46],[-112,-62],[-87,-72],[-58,-74],[-40,-78],[-40,78]]]}},
+    {"type":"Feature","id":"perimeter","properties":{"highway":"secondary"},"geometry":{"type":"LineString","coordinates":[[-173,-77],[-156,-120],[-104,-141],[104,-141],[144,-116],[168,-77],[168,77],[144,116],[104,141],[-104,141],[-156,120],[-173,77],[-173,-77]]}},
+    {"type":"Feature","id":"west","properties":{"highway":"secondary"},"geometry":{"type":"LineString","coordinates":[[-458,-77],[-173,-77]]}},
+    {"type":"Feature","id":"north","properties":{"highway":"tertiary"},"geometry":{"type":"LineString","coordinates":[[-104,141],[-104,235]]}},
+    {"type":"Feature","id":"east","properties":{"highway":"secondary"},"geometry":{"type":"LineString","coordinates":[[168,77],[452,77]]}},
+    {"type":"Feature","id":"south","properties":{"highway":"tertiary"},"geometry":{"type":"LineString","coordinates":[[104,-141],[104,-247]]}},
+    {"type":"Feature","id":"east-walk","properties":{"highway":"footway"},"geometry":{"type":"LineString","coordinates":[[149,-99],[125,-67],[101,-56]]}},
+    {"type":"Feature","id":"south-walk","properties":{"highway":"footway"},"geometry":{"type":"LineString","coordinates":[[-42,-77],[-40,-141]]}},
+    {"type":"Feature","id":"west-court","properties":{"building":"commercial","height":18},"geometry":{"type":"Polygon","coordinates":[[[-373,-51],[-283,-51],[-283,6],[-373,6],[-373,-51]]]}},
+    {"type":"Feature","id":"pool","properties":{"building":"commercial","height":23},"geometry":{"type":"Polygon","coordinates":[[[-258,-50],[-208,-50],[-208,53],[-258,53],[-258,-50]]]}},
+    {"type":"Feature","id":"north-hotel","properties":{"building":"commercial","height":32},"geometry":{"type":"Polygon","coordinates":[[[-85,167],[25,167],[25,195],[-85,195],[-85,167]]]}},
+    {"type":"Feature","id":"cafe","properties":{"building":"commercial","height":12},"geometry":{"type":"Polygon","coordinates":[[[56,162],[108,162],[108,203],[56,203],[56,162]]]}},
+    {"type":"Feature","id":"east-court","properties":{"building":"commercial","height":19},"geometry":{"type":"Polygon","coordinates":[[[277,101],[373,101],[373,150],[277,150],[277,101]]]}},
+    {"type":"Feature","id":"pavilion","properties":{"building":"commercial","height":15},"geometry":{"type":"Polygon","coordinates":[[[197,99],[254,99],[254,135],[197,135],[197,99]]]}},
+    {"type":"Feature","id":"bookshop","properties":{"building":"commercial","height":9},"geometry":{"type":"Polygon","coordinates":[[[-108,-198],[-51,-198],[-51,-169],[-108,-169],[-108,-198]]]}},
+    {"type":"Feature","id":"restaurant","properties":{"building":"commercial","height":13},"geometry":{"type":"Polygon","coordinates":[[[-39,-192],[22,-192],[22,-167],[-39,-167],[-39,-192]]]}}
+  ]
+}

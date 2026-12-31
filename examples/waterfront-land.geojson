@@ -1,0 +1,21 @@
+{"type":"FeatureCollection","name":"Harbor Point (fictional)","coordinates":"local-m","features":[
+{"type":"Feature","id":"bay","properties":{"kind":"sea"},"geometry":{"type":"Polygon","coordinates":[[[-4500,-4200],[4500,-4200],[4500,-85],[-4500,-85],[-4500,-4200]]]}},
+{"type":"Feature","id":"quay","properties":{"kind":"coastline"},"geometry":{"type":"LineString","coordinates":[[-950,-85],[950,-85]]}},
+{"type":"Feature","id":"walk","properties":{"kind":"path","width":5},"geometry":{"type":"LineString","coordinates":[[-610,-79],[610,-79]]}},
+{"type":"Feature","id":"grove-8","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-588,-72],[-522,-72],[-522,-26],[-588,-26],[-588,-72]]]}},
+{"type":"Feature","id":"grove-7","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-514,-72],[-448,-72],[-448,-26],[-514,-26],[-514,-72]]]}},
+{"type":"Feature","id":"grove-6","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-440,-72],[-374,-72],[-374,-26],[-440,-26],[-440,-72]]]}},
+{"type":"Feature","id":"grove-5","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-366,-72],[-300,-72],[-300,-26],[-366,-26],[-366,-72]]]}},
+{"type":"Feature","id":"grove-4","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-292,-72],[-226,-72],[-226,-26],[-292,-26],[-292,-72]]]}},
+{"type":"Feature","id":"grove-3","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-218,-72],[-152,-72],[-152,-26],[-218,-26],[-218,-72]]]}},
+{"type":"Feature","id":"grove-2","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-144,-72],[-78,-72],[-78,-26],[-144,-26],[-144,-72]]]}},
+{"type":"Feature","id":"grove-1","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[-70,-72],[-4,-72],[-4,-26],[-70,-26],[-70,-72]]]}},
+{"type":"Feature","id":"grove0","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[4,-72],[70,-72],[70,-26],[4,-26],[4,-72]]]}},
+{"type":"Feature","id":"grove1","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[78,-72],[144,-72],[144,-26],[78,-26],[78,-72]]]}},
+{"type":"Feature","id":"grove2","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[152,-72],[218,-72],[218,-26],[152,-26],[152,-72]]]}},
+{"type":"Feature","id":"grove3","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[226,-72],[292,-72],[292,-26],[226,-26],[226,-72]]]}},
+{"type":"Feature","id":"grove4","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[300,-72],[366,-72],[366,-26],[300,-26],[300,-72]]]}},
+{"type":"Feature","id":"grove5","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[374,-72],[440,-72],[440,-26],[374,-26],[374,-72]]]}},
+{"type":"Feature","id":"grove6","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[448,-72],[514,-72],[514,-26],[448,-26],[448,-72]]]}},
+{"type":"Feature","id":"grove7","properties":{"kind":"park"},"geometry":{"type":"Polygon","coordinates":[[[522,-72],[588,-72],[588,-26],[522,-26],[522,-72]]]}}
+]}

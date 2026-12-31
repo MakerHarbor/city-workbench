@@ -1,0 +1,26 @@
+{
+  "name": "city-workbench",
+  "version": "0.15.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local GeoJSON and static GLB to an offline 3D district, model and review report.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tools/test.mjs --landmark && node tools/test-glb.mjs && node tools/test-landmark.mjs && node tools/test-compare.mjs && node --test test/*.test.mjs",
+    "demo": "node city.mjs demo --landmark examples/arch.glb --place 36,-56,17",
+    "verify": "node city.mjs verify --strict",
+    "crew": "node lib/crew-cli.mjs",
+    "test:assembly": "node --test test/crew-cli.test.mjs test/crew-plan.test.mjs test/handoff.test.mjs test/layer-review.test.mjs test/lighting-variants.test.mjs test/metric-frame.test.mjs",
+    "release:check": "python3 -B tools/test-release.py && python3 -B tools/release.py --check",
+    "release:zip": "python3 -B tools/release.py",
+    "waterfront": "node city.mjs dusk examples/waterfront.geojson --look examples/waterfront.json --land examples/waterfront-land.geojson --structures examples/waterfront-structures.json --strict --out dist-waterfront && node city.mjs verify-dusk --out dist-waterfront --strict",
+    "pipeline": "node city.mjs pipeline examples/waterfront.geojson --look examples/waterfront.json --land examples/waterfront-land.geojson --structures examples/waterfront-structures.json --out dist-pipeline --strict && node city.mjs verify-pipeline --out dist-pipeline --strict"
+  },
+  "devDependencies": {
+    "three": "0.180.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}

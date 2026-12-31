@@ -1,0 +1,4 @@
+interface:
+  display_name: "City Workbench"
+  short_description: "Build 3D districts and check geometry from local photos and video"
+  default_prompt: "Use $city-workbench to build the bundled waterfront example, verify it and show the landmark structure."

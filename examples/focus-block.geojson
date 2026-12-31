@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "coordinates": "local-m",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "target",
+      "properties": {
+        "height": 30,
+        "building": "yes",
+        "style": "tower"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              90,
+              -6
+            ],
+            [
+              110,
+              -6
+            ],
+            [
+              110,
+              6
+            ],
+            [
+              90,
+              6
+            ],
+            [
+              90,
+              -6
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

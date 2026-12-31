@@ -1,0 +1,10 @@
+{
+  "optics": {
+    "atmosphere": true,
+    "elevation": 5,
+    "exposure": 0.32,
+    "bloom": 0.17,
+    "contact": 0.76,
+    "temperature": -0.025
+  }
+}
